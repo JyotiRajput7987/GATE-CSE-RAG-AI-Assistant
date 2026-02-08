@@ -1,19 +1,24 @@
-# 🎓 GATE AI Teaching Assistant (Offline RAG)
+# GATE AI Teaching Assistant
 
-An AI-powered teaching assistant for GATE CS aspirants that answers questions
-strictly from academic PDFs using Retrieval-Augmented Generation (RAG).
+An AI-powered teaching assistant for GATE CSE preparation.
 
-## 🚀 Features
-- Offline & API-free LLM (FLAN-T5)
-- FAISS-based semantic search
-- Hallucination control using similarity threshold
-- 2-mark and 5-mark answer modes
-- Confidence score for generated answers
+## Features
+- PDF-based knowledge ingestion
+- Intelligent question answering
+- Chunking & vector search using FAISS
+- Simple Streamlit UI
 
-## 🛠 Tech Stack
-Python, Streamlit, FAISS, SentenceTransformers, Transformers
+## Tech Stack
+- Python
+- Streamlit
+- FAISS
+- Sentence Transformers
+- Transformers
 
-## ▶ Run Locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
+## How to Run
+1. Create virtual environment
+2. Install dependencies
+3. Run `streamlit run app.py`
+
+## Status
+Project under active development
