@@ -1,0 +1,17 @@
+Project: GATE AI Teaching Assistant (Offline RAG)
+
+Features:
+- PDF-based knowledge ingestion
+- Custom text chunking
+- SentenceTransformer embeddings
+- FAISS semantic search
+- Offline FLAN-T5 LLM for answer generation
+- Hallucination control using similarity threshold
+- Confidence score for answers
+- Multi-subject support with source highlighting
+
+Tech Stack:
+Python, Streamlit, FAISS, SentenceTransformers, Transformers
+
+Status:
+Successfully built and tested locally.
